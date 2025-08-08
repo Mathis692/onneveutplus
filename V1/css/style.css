@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #222;
+    color: white;
+}
+
+#app {
+    display: flex;
+    height: 100vh;
+}
+
+#sidebar {
+    background: #333;
+    padding: 20px;
+    width: 300px;
+    overflow-y: auto;
+}
+
+#canvasContainer {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #555;
+}
+
+input, select, button {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #ff5f00;
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff7f33;
+}
+
+canvas {
+    height: 900px;
+    background: white;
+    border: 2px solid black;
+}
+
+@font-face {
+  font-family: 'Aspekta';
+  src: url('../fonts/Aspekta-900.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+.layout-thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.layout-thumb {
+  width: 200px;
+  background: #222;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  user-select: none;
+  border: 2px solid transparent;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.layout-thumb.selected,
+.layout-thumb:hover {
+  border-color: #ff5f00;
+}
+
+.layout-title {
+  font-weight: bold;
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.layout-preview {
+  background: #333;
+  border-radius: 6px;
+  overflow: hidden;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-preview .block {
+  width: 100%;
+  transition: background-color 0.3s;
+}
